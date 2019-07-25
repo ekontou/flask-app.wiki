@@ -1,0 +1,1 @@
+Welcome to the flask-app wiki! Here I have worked on the containerization of Jupyter Notebook dependencies. The docker is available in docker hub (path: ekontou/mynotebook).
